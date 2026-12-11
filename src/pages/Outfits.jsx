@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { FileInput, Label } from "flowbite-react";
-import faceless from '../assets/faceless.png'
+import faceless from '../assets/Faceless.png'
 import { Input } from '@mui/material';
 import { addOutfitAPI, deleteOutfitAPI, getOutfitsAPI, uploadImageAPI } from '../services/apiServices';
 import { useParams } from 'react-router-dom';
